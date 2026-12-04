@@ -31,7 +31,7 @@ I build AI systems that hold up in production and under regulatory audit. My wor
 ### What I Work On
 - **Applied AI & LLMs:** Production NER/OCR document intelligence pipelines, semantic search (Milvus, IBM Granite), and systematic LLM evaluation.
 - **AI Governance & Reliability:** Automated model governance (`watsonx.governance`), compliance & security controls (IBM Guardium, IBM Security Verify), and zero-incident production operations.
-- **Community:** STEM mentor and workshop leader with Technovation Girls, P-TECH, and IBM's Open Innovation Community.
+- **Community:** STEM mentor and leader with Technovation Girls, P-TECH, and IBM's Open Innovation Community.
 
 ---
 
