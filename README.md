@@ -23,6 +23,12 @@ I build AI systems that hold up in production and under regulatory audit. My wor
   - Combines a **Multi-Task Learning** neural network trained on 100k synthetic matchups (**0.0172** win-probability MAE, **100%** tactical accuracy), a progression-aware **Genetic Algorithm**, a **TF-IDF** item/berry recommender, and **LLM** battle tips (Llama 3 via Ollama; Gemini 2.5 Flash in production), validated against PvPoke.
   - Deployed with a **React + IBM Carbon** frontend on GitHub Pages and a lightweight pure-NumPy **FastAPI** inference service on Render.
   - 🔗 [Live Team Builder](https://kimlizette.github.io/team_builder/) · [Dissertation Showcase](https://github.com/kimlizette/pokemon_line_matching_showcase) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24601700)
+ 
+- **[Streaming Customer Analytics](https://github.com/kimlizette/streaming-customer-analytics)** — End-to-end machine learning project analyzing **5,000 digital streaming subscribers** with leakage-free pipelines for monthly spend forecasting, churn prediction, and customer segmentation.
+  - **Multivariate Linear Regression** achieved **R² = 0.8861** (**\$1.36/mo MAE**), outperforming Random Forest and a Keras ANN; scaled **KNN + train-only SMOTE** achieved **0.972 AUC-ROC** and **92.0% churn recall** (catching 412 of 448 churners).
+  - **K-Means (`k = 4`)** segmented users across a ~10× churn-rate gap (7.7% to 72.7%), identifying **Dormant VIPs** (42.9% churn, ~\$54/mo) as the highest-ROI retention target.
+  - 🔗 [GitHub Repo](https://github.com/kimlizette/streaming-customer-analytics) · [Analysis Notebook](https://github.com/kimlizette/streaming-customer-analytics/blob/main/notebooks/streaming_customer_analytics.ipynb)
+
 
 - **[UNIPOLI Virtual Tour](https://itchihuahua.mx/revista_electro/2021/C-Sub13.pdf)** — Published technical article (BSc in Telematics Engineering, First Class) detailing the web architecture, interactive navigation pipeline, and UX design behind Universidad Politécnica de Durango's virtual tour.
 
